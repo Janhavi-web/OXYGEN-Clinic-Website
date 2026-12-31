@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="oxyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#0f766e" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="54" fill="url(#oxyGrad)" />
+  <circle cx="60" cy="60" r="42" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-opacity="0.35" />
+  <circle cx="60" cy="60" r="33" fill="none" stroke="#ffffff" stroke-width="2" stroke-opacity="0.85" />
+  <circle cx="88" cy="34" r="5.5" fill="#99f6e4" />
+  <path d="M60 32C47.5 44.5 44.5 59 53.5 72C56.8 76.7 59.5 80 60 85C60.5 80 63.2 76.7 66.5 72C75.5 59 72.5 44.5 60 32Z" fill="#ffffff" />
+  <path d="M60 41V82" stroke="#0f766e" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M60 59L52.5 52.5M60 66L67.5 59.5" stroke="#0f766e" stroke-width="2.2" stroke-linecap="round" />
+</svg>

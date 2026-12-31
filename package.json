@@ -1,0 +1,23 @@
+{
+  "name": "oxygen-homeopathy-clinic",
+  "version": "1.0.0",
+  "description": "OXYGEN — Comprehensive Homeopathic Clinic Care & Operations Web App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/build.js",
+    "test": "node tests/run-tests.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "healthcare",
+    "homeopathy",
+    "clinic",
+    "appointment-booking",
+    "qr-payments"
+  ],
+  "license": "MIT"
+}

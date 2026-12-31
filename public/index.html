@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OXYGEN — Homeopathic Clinic Care &amp; Operations</title>
+  <meta name="description" content="OXYGEN connects homeopathic doctors, patients, and clinic administrators with real-time remedy schedules, appointment booking, UPI QR payments in INR, offline emergency guides, and opt-in counseling." />
+  <meta name="theme-color" content="#0f766e" />
+  <meta property="og:title" content="OXYGEN — Homeopathic Care &amp; Clinic Platform" />
+  <meta property="og:description" content="Doctor-controlled remedies, automated medication reminders, appointment booking, INR QR checkout, and emergency guidance." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="welcome-screen" id="welcomeScreen" role="button" tabindex="0" aria-label="Enter OXYGEN Homeopathic Care">
+    <div class="welcome-center">
+      <img class="welcome-logo" src="/logo.svg" alt="OXYGEN botanical medical emblem" width="118" height="118" />
+      <h1 class="welcome-title">OXYGEN</h1>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" id="brandHome" title="Show Welcome Screen" aria-label="OXYGEN — Show welcome screen">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="/logo.svg" alt="" width="40" height="40" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">OXYGEN</span>
+          <span class="brand-sub" id="clinicName">City Care Homeopathic Clinic</span>
+        </span>
+      </button>
+
+      <nav class="role-switcher" aria-label="Switch portal view">
+        <button type="button" class="role-btn" data-role="doctor">Doctor Portal</button>
+        <button type="button" class="role-btn active" data-role="patient">Patient App</button>
+        <button type="button" class="role-btn" data-role="admin">Admin Overview</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="sync-pill" id="syncStatus" title="Real-time clinic sync active">
+          <span class="sync-dot" aria-hidden="true"></span> Live
+        </span>
+        <div class="notif-wrap">
+          <button type="button" class="icon-btn" id="notifToggle" aria-label="Notifications" aria-expanded="false" aria-controls="notifPopover">
+            Alerts <span class="badge hidden" id="notifBadge">0</span>
+          </button>
+          <div class="notif-popover hidden" id="notifPopover" role="region" aria-label="Notifications list">
+            <div class="popover-head">
+              <strong>Notifications</strong>
+              <button type="button" class="link-btn" id="markReadBtn">Mark all read</button>
+            </div>
+            <ul class="notif-list" id="notifList"></ul>
+          </div>
+        </div>
+        <button type="button" class="ghost-btn" id="resetDemoBtn" title="Restore sample clinic data">Reset</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main-content" tabindex="-1">
+    <div class="privacy-banner" id="privacyBanner"></div>
+    <nav class="subnav" id="subnav" aria-label="Section navigation"></nav>
+    <section id="workspace" aria-live="polite"></section>
+  </main>
+
+  <footer class="clinic-footer">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-brand">OXYGEN — <span id="footerClinicName">City Care Homeopathic Clinic</span></div>
+        <p class="muted" id="footerClinicAddress">24 Harmony Health Avenue, Indiranagar, Bengaluru 560038 · Mon–Sat: 9:00 AM – 7:00 PM IST</p>
+        <div class="footer-contacts">
+          <a class="contact-link" id="footerPhoneLink" href="tel:+919876501990">Call +91-98765-01990</a>
+          <span aria-hidden="true">·</span>
+          <a class="contact-link" id="footerEmailLink" href="mailto:care@oxygenhomeopathy.in">care@oxygenhomeopathy.in</a>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Quick links">
+        <a href="#patient/home" data-route-role="patient" data-route-tab="home">Home</a>
+        <a href="#patient/booking" data-route-role="patient" data-route-tab="booking">Book Visit</a>
+        <a href="#patient/payments" data-route-role="patient" data-route-tab="payments">Pay via QR</a>
+        <a href="#patient/emergency" data-route-role="patient" data-route-tab="emergency">Emergency Guide</a>
+        <a href="#patient/contact" data-route-role="patient" data-route-tab="contact">Contact Clinic</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card" id="modalContent"></div>
+  </div>
+
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
